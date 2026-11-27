@@ -1,0 +1,11 @@
+body{
+    word-spacing: 10px;
+ }
+
+ img {
+  width: 80%;
+  max-width: 600px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+}
